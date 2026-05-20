@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="game-panel" aria-label="Simple chess game">
+      <div class="top-bar">
+        <div>
+          <h1>JOYBOY</h1>
+          <p id="status" class="status">White to move</p>
+        </div>
+        <button id="resetButton" type="button">Reset</button>
+      </div>
+
+      <div id="board" class="board" aria-label="Chess board"></div>
+
+      <div class="captured-row" aria-label="Captured pieces">
+        <div>
+          <h2>White captured</h2>
+          <p id="whiteCaptured" class="captured"></p>
+        </div>
+        <div>
+          <h2>Black captured</h2>
+          <p id="blackCaptured" class="captured"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
